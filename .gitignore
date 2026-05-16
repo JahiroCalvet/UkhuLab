@@ -1,0 +1,60 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.manifest
+*.spec
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+ukhulab-env/
+
+# ── Fortran compiled objects ──────────────────────────────────────────────────
+*.o
+*.mod
+*.out
+ukhu_sim
+ukhu_sim.exe
+
+# ── Workspace / runtime binary output ────────────────────────────────────────
+workspace/run/*.bin
+workspace/run/Entrada.txt
+workspace/run/
+
+# ── Models output ─────────────────────────────────────────────────────────────
+models/*.bin
+models/*.npy
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── pytest / coverage ─────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
